@@ -11,7 +11,8 @@ In this project, I'll be documenting my progress at learning C++
 For this moment, I've known:
 
 - Conditionals:
-    -if
+    - if
+    - switch & case
 
 - Bucles:
     - While
@@ -22,3 +23,4 @@ For this moment, I've known:
     - Double
     - Bool
     - String
+    - Char
