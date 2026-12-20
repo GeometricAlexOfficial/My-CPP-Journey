@@ -9,16 +9,16 @@
 In this project, I'll be documenting my progress at learning C++
 
 For this moment, I've known:
-`
-    - Conditionals:
-        -if
 
-    - Bucles:
-        - While
+- Conditionals:
+    -if
 
-    - Variables:
-        - Int
-        - Float
-        - Double
-        - Bool
-        - String`
+- Bucles:
+    - While
+
+- Variables:
+    - Int
+    - Float
+    - Double
+    - Bool
+    - String
