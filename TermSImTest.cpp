@@ -68,6 +68,5 @@ int main() {
             std::cout << "command unrecognized. (help?)\n";
         }
     }
-
     return 0;
 }
