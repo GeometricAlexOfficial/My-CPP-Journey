@@ -9,6 +9,7 @@
 In this project, I'll be documenting my progress at learning C++
 
 For this moment, I've known:
+`
     - Conditionals:
         -if
 
@@ -20,4 +21,4 @@ For this moment, I've known:
         - Float
         - Double
         - Bool
-        - String
+        - String`
