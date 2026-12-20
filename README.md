@@ -13,10 +13,9 @@ For this moment, I've known:
 - Conditionals:
     - if
     - switch & case
-
-- Bucles:
+- Loops:
     - While
-
+    - For
 - Variables:
     - Int
     - Float
